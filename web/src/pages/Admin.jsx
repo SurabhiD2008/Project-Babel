@@ -26,7 +26,7 @@ function BarChart({ entries }) {
           <g key={i}>
             <rect x={x} y={y} width={bw} height={h} fill={e.color || "#B8944A"} rx="2" opacity="0.88" />
             <text x={x + bw / 2} y={y - 5} fill="#D4A855" fontFamily="Space Mono" fontSize="10" textAnchor="middle">{e.value}</text>
-            <text x={x + bw / 2} y={H - 9} fill="rgba(237,232,222,.6)" fontFamily="Space Mono" fontSize="7.5" textAnchor="middle">{String(e.label).slice(0, 9).toUpperCase()}</text>
+            <text x={x + bw / 2} y={H - 9} fill="rgba(237,232,222,.75)" fontFamily="Space Mono" fontSize="7.5" textAnchor="middle">{String(e.label).slice(0, 9).toUpperCase()}</text>
           </g>
         );
       })}

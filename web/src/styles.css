@@ -6,19 +6,19 @@
 :root{
   --ink:#07060E;
   --bg:#0F1119;
-  --warm:#EDE8DE;
-  --warm-bright:#F0ECE4;
+  --warm:#F5F1EA;
+  --warm-bright:#FAF8F3;
   --amber:#B8944A;
   --amber-light:#D4A855;
-  --amber-dim:rgba(184,148,74,.55);
+  --amber-dim:rgba(184,148,74,.72);
   --amber-ghost:rgba(184,148,74,.07);
   --violet:rgba(107,95,232,.8);
   --violet-solid:#6B5FE8;
   --violet-dim:rgba(107,95,232,.2);
   --border:rgba(184,148,74,.12);
   --border-dim:rgba(237,232,222,.07);
-  --text-muted:rgba(237,232,222,.42);
-  --text-faint:rgba(237,232,222,.22);
+  --text-muted:rgba(237,232,222,.58);
+  --text-faint:rgba(237,232,222,.34);
   --grid-line:rgba(184,148,74,.022);
 
   --font-display:"Playfair Display", Georgia, serif;
@@ -67,7 +67,7 @@ a{ color:inherit; text-decoration:none; }
 /* Section labels */
 .label{
   font-family:var(--font-mono); text-transform:uppercase;
-  font-size:8px; letter-spacing:.2em; color:rgba(184,148,74,.38);
+  font-size:8px; letter-spacing:.2em; color:rgba(184,148,74,.52);
 }
 .label-line{
   padding-bottom:.5rem; border-bottom:.5px solid rgba(184,148,74,.09);
@@ -122,7 +122,7 @@ nav.topnav{
 .btn:disabled{ opacity:.55; cursor:default; }
 .btn-amber{ background:var(--amber); color:var(--ink); border-color:var(--amber); }
 .btn-amber:hover{ background:var(--amber-light); border-color:var(--amber-light); }
-.btn-ghost{ background:none; border:.5px solid rgba(184,148,74,.22); color:rgba(184,148,74,.7); }
+.btn-ghost{ background:none; border:.5px solid rgba(184,148,74,.22); color:rgba(184,148,74,.85); }
 .btn-ghost:hover{ border-color:var(--amber); color:var(--amber-light); }
 .btn-violet{ background:rgba(107,95,232,.12); border:.5px solid rgba(107,95,232,.3); color:var(--violet); }
 .btn-violet:hover{ background:rgba(107,95,232,.2); }
@@ -362,7 +362,7 @@ footer{ border-top:.5px solid var(--border); margin-top:4rem; padding:3rem 0; po
 .rail-dot{ width:8px; height:8px; border-radius:50%; background:var(--border); transition:background .25s, transform .25s ease-out; }
 .rail-dot.active{ transform:scale(1.35); }
 .rail-dot.active{ background:var(--amber); }
-.rail-dot.done{ background:var(--amber-dim); }
+.rail-dot.done{ background:rgba(184,148,74,.55); }
 .rail-line{ width:1px; height:40px; background:var(--border); }
 .essay{ max-width:640px; }
 .essay .dropcap::first-letter{ font-family:var(--font-display); font-weight:900; color:var(--amber); font-size:3.4rem; float:left; line-height:.8; padding:6px 10px 0 0; }
@@ -372,7 +372,7 @@ footer{ border-top:.5px solid var(--border); margin-top:4rem; padding:3rem 0; po
 .sec-divider span{ font-family:var(--font-mono); font-size:9px; color:var(--amber-dim); letter-spacing:.2em; }
 .sec-divider::before, .sec-divider::after{ content:""; flex:1; height:.5px; background:var(--border); }
 .essay-quote{ font-family:var(--font-display); font-style:italic; font-size:1.3rem; color:var(--warm-bright); border-left:2px solid var(--amber); padding-left:20px; margin:2rem 0; }
-.inline-word{ color:var(--amber-light); border-bottom:1px dotted var(--amber-dim); cursor:pointer; font-style:italic; position:relative; }
+.inline-word{ color:var(--amber-light); border-bottom:1px dotted rgba(184,148,74,.55); cursor:pointer; font-style:italic; position:relative; }
 .theory-toc{ position:sticky; top:80px; }
 .essay > div[id]{ scroll-margin-top:72px; }
 .theory-toc a{ display:block; font-size:11px; color:var(--text-muted); padding:6px 0; border-left:1px solid var(--border); padding-left:12px; transition:all .15s; }
@@ -397,7 +397,7 @@ footer{ border-top:.5px solid var(--border); margin-top:4rem; padding:3rem 0; po
 .compose-footer .stat-line{ font-family:var(--font-mono); font-size:8.5px; color:var(--text-faint); letter-spacing:.1em; text-transform:uppercase; }
 .palette-card{ border:.5px solid var(--border-dim); border-radius:4px; padding:14px; margin-bottom:12px; transition:border-color .15s; }
 .palette-card:hover{ border-color:var(--amber); }
-.palette-card .quote{ font-size:11px; color:var(--text-muted); font-style:italic; border-left:1px solid var(--amber-dim); padding-left:10px; margin:8px 0; }
+.palette-card .quote{ font-size:11px; color:var(--text-muted); font-style:italic; border-left:1px solid rgba(184,148,74,.55); padding-left:10px; margin:8px 0; }
 .export-box{ border:.5px solid var(--border); border-radius:4px; padding:16px; margin-top:16px; }
 .export-box .btn{ margin-bottom:8px; }
 

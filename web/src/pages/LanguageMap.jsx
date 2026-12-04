@@ -121,7 +121,7 @@ export default function LanguageMap() {
     ].map(([x, y, anchor, label]) => {
       const t = document.createElementNS(NS, "text");
       t.setAttribute("x", x); t.setAttribute("y", y); t.setAttribute("text-anchor", anchor);
-      t.setAttribute("fill", "rgba(237,232,222,.38)"); t.setAttribute("font-family", "Space Mono"); t.setAttribute("font-size", "9");
+      t.setAttribute("fill", "rgba(237,232,222,.52)"); t.setAttribute("font-family", "Space Mono"); t.setAttribute("font-size", "9");
       t.setAttribute("style", "text-transform:uppercase;letter-spacing:1.5px"); t.textContent = label;
       g.insertBefore(t, g.firstChild); return t;
     });
